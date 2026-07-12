@@ -1,0 +1,266 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    background: black;
+    background-image: linear-gradient(to top, rgba(87, 54, 54, 0.842), #333333a9), url("/diseno/inP/image.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1em 2em;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    list-style: none;
+}
+
+li, a {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    text-shadow: 1px 1px 2px black;
+    transition: all .30s ease;
+    font-weight: 800;
+    color: white;
+}
+
+a:hover {
+    color: rgb(233, 69, 69);
+}
+
+input {
+    border-radius: 10px;
+    width: 20vw;
+    padding: 5px 10px;
+    border: none;
+}  
+
+/* Main Home Layout */
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+main .frame {
+    width: 80vw;
+    max-width: 800px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 3em;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 4rem;
+    font-family: Cambria, Georgia, serif;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+.texinfo {
+    color: white;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+span{
+    
+    font-size: 2rem;
+    font-weight: bold;
+     text-transform:capitalize;
+     text-shadow: 1px 1px 2px black;
+    
+}
+
+/* Button with clean gradient transition */
+.start {
+    margin-top: 30px;
+    font-family: Cambria, Georgia, serif;
+    font-size: 20px;
+    width: 200px;
+    border-radius: 50px;
+    padding: .5em;
+    color: rgb(8, 8, 8);
+    background: linear-gradient(to right, hsl(0, 89%, 43%) 50%,rgba(158, 12, 2, 0.63) 75%,rgb(94, 1, 1));
+    background-size: 200% 700%;    
+    background-position: right bottom;     
+    cursor: pointer;    
+    border: none;
+    transition: all 0.65s ease-in-out;
+    box-shadow: 1px 2px 5px black;
+    font-weight: 600;
+}
+
+.start:hover {
+    background-position: left bottom;
+    transform: scale(.97);
+    color: wheat;
+}
+
+/* Page 2 Specific Styles */
+.body2 {
+    background: black;
+    padding: 2em;
+    animation: page2 1s forwards;
+}
+
+.wrapper2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.main2 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.img_wrapper {
+    
+    display: flex;
+    justify-content: center;
+    position: relative;
+    flex-wrap: wrap;   
+    gap: 15px;
+    background: rgba(252, 252, 252, 0.1);
+    padding: 2em;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
+
+
+.im_content {
+
+    display: flex;
+    position: relative;
+    width: 20vw;
+    height: 20vh;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.img_text{
+
+    position: absolute;    
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    text-align: center;
+    padding: 5px;
+    opacity: 0;
+    transition:  0;
+    transition: opacity 0.35s ease ;
+
+
+}
+
+.im_content:hover .img_text{
+    opacity: 1;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Fixed sidebar dimensions */
+.information, .left_side {
+    content: " inwe";
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    height: 20vh;
+    margin: 10px auto;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+
+/* Animations */
+@keyframes page2 {
+    from {
+        opacity: 0;   
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+@media screen and (max-width: 675px ) {
+
+   
+    .body2{
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        display: flex;
+        flex-direction:column;
+        justify-content: center;        
+    }
+    
+    
+    .img_wrapper{
+        display: flex;
+        justify-content: center;
+        background: linear-gradient(to right,rgba(33, 33, 182, 0.315) 40%, rgb(3, 68, 90) 50%);
+        background-size: 100% 100%;
+        background-position: right bottom;
+        transition:  .65s ease-in-out;
+        border-radius: 10px;
+    }
+
+}
